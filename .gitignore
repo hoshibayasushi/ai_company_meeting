@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# venv
+.venv/
+venv/
+ENV/
+env/
+
+# OS/Editor
+.DS_Store
+.vscode/
+.idea/
+
+# App runtime artifacts
+runs/
+*.log
+
+# Local secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Data: keep templates only (adjust if you want to publish some data)
+data/agents/instances/*/lifelog.md
+data/agents/instances/*/livelog.md
+data/agents/instances/*/life_log.md
+
+# If you want to keep agent personas public but not private notes,
+# consider excluding entire instances and add a template folder instead:
+# data/agents/instances/
